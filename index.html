@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Feliz Cumpleaños, Mateo 💙❤️🏆⚽</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: radial-gradient(circle at top, #0b1c3d, #020816);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #fff;
+  }
+
+  .stadium-glow {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 10%, rgba(255,255,255,0.18), transparent 40%),
+      radial-gradient(circle at 80% 10%, rgba(255,255,255,0.18), transparent 40%);
+    z-index: 0;
+  }
+
+  /* Confeti y balones flotando */
+  .confetti, .ball {
+    position: absolute;
+    top: 110vh;
+    opacity: 0.9;
+    animation: floatUp linear infinite;
+    z-index: 1;
+  }
+
+  .confetti { width: 10px; height: 16px; }
+  .ball { font-size: 42px; }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg) scale(0.8); opacity: 0; }
+    10% { opacity: 1; }
+    100% { transform: translateY(-140vh) rotate(360deg) scale(1.1); opacity: 0; }
+  }
+
+  .card {
+    position: relative;
+    z-index: 2;
+    background: rgba(255,255,255,0.95);
+    color: #222;
+    max-width: 760px;
+    margin: 20px;
+    padding: 34px 30px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #004d98, #a50044);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    margin: 10px 0;
+    color: #a50044;
+    font-size: 2.3rem;
+  }
+
+  .subtitle {
+    color: #004d98;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: #333;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    text-align: left;
+  }
+
+  .highlight { color: #a50044; font-weight: 700; }
+
+  .romantic {
+    margin: 18px 0;
+    text-align: center;
+    font-weight: 600;
+    color: #a50044;
+  }
+
+  .signature {
+    margin-top: 28px;
+    text-align: right;
+    font-style: italic;
+    color: #444;
+  }
+
+  .footer {
+    margin-top: 18px;
+    font-size: 0.9rem;
+    color: #777;
+    text-align: center;
+  }
+
+  /* Botones y cajas de audio */
+  .btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #004d98, #a50044);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  }
+
+  .audio-box {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 14px;
+    background: #f0f0f0;
+    color: #222;
+  }
+</style>
+</head>
+<body>
+  <div class="stadium-glow"></div>
+
+  <!-- CONFETI -->
+  <div class="confetti" style="left:5%; background:#004d98; animation-duration:12s;"></div>
+  <div class="confetti" style="left:15%; background:#a50044; animation-duration:10s;"></div>
+  <div class="confetti" style="left:30%; background:#ffd700; animation-duration:14s;"></div>
+  <div class="confetti" style="left:50%; background:#004d98; animation-duration:11s;"></div>
+  <div class="confetti" style="left:70%; background:#a50044; animation-duration:13s;"></div>
+  <div class="confetti" style="left:85%; background:#ffd700; animation-duration:15s;"></div>
+
+  <!-- BALONES -->
+  <div class="ball" style="left:10%; animation-duration:16s;">⚽</div>
+  <div class="ball" style="left:30%; animation-duration:14s;">⚽</div>
+  <div class="ball" style="left:50%; animation-duration:18s;">⚽</div>
+  <div class="ball" style="left:70%; animation-duration:15s;">⚽</div>
+  <div class="ball" style="left:90%; animation-duration:17s;">⚽</div>
+
+  <div class="card">
+    <div class="badge">💙❤️ Força Barça ❤️💙</div>
+
+    <h1>¡Feliz cumpleaños, Mateo! 🏆⚽</h1>
+    <div class="subtitle">Una noche de Champions al estilo Barcelona ✨</div>
+
+    <p>Querido <span class="highlight">Mateo</span>,</p>
+
+    <p>
+      Hoy el estadio se viste de blaugrana y todo está listo para celebrar al crack que hace
+      mis días más bonitos: tú. Como en las noches mágicas del <span class="highlight">Barça</span>,
+      hoy se juega con el corazón. 💙❤️
+    </p>
+
+    <p>
+      Así como <span class="highlight">Messi</span> hizo historia con su magia, tú haces historia
+      en mi vida con cada sonrisa, cada abrazo y cada momento juntos. Eres mi gol en el último
+      minuto y mi victoria favorita. 💖
+    </p>
+
+    <p>
+      Que este nuevo año venga lleno de sueños cumplidos, risas y muchos recuerdos a tu lado.
+      Yo prometo seguir alentándote siempre, en cada partido de la vida. 🏆
+    </p>
+
+    <div class="romantic">
+      Hoy celebramos tu cumpleaños… pero yo celebro tenerte conmigo 💕
+    </div>
+
+    <!-- PRIMERO: MENSAJE DE MESSI -->
+    <button class="btn" onclick="mostrarMensajeMessi()">
+      🎁 Abrir mensaje sorpresa de Messi 🐐
+    </button>
+
+    <div class="audio-box" id="messiAudioBox">
+      <p style="margin: 0 0 8px; text-align:center; font-weight:600;">
+        🎙️ Mensaje especial para ti
+      </p>
+      <audio id="audioMessi" controls autoplay onended="mostrarCancion()">
+        <source src="mensaje_messi.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+
+    <!-- DESPUÉS: CANCIÓN DE CUMPLEAÑOS -->
+    <div class="audio-box" id="cancionBox">
+      <p style="margin: 0 0 8px; text-align:center; font-weight:600;">
+        🎵 Y ahora… tu canción de cumpleaños 🎵
+      </p>
+      <audio controls autoplay>
+        <source src="feliz_cumple.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+
+    <div class="signature">
+      Con todo mi amor,<br/>
+      <strong>Alinita</strong>
+    </div>
+
+    <div class="footer">
+      Hecho con amor, estilo Barça y noche de Champions 💙❤️
+    </div>
+  </div>
+
+<script>
+  function mostrarMensajeMessi() {
+    var box = document.getElementById("messiAudioBox");
+    box.style.display = "block";
+    box.scrollIntoView({ behavior: "smooth" });
+  }
+
+  function mostrarCancion() {
+    var cancion = document.getElementById("cancionBox");
+    cancion.style.display = "block";
+    cancion.scrollIntoView({ behavior: "smooth" });
+  }
+</script>
+</body>
+</html>
